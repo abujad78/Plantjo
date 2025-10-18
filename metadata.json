@@ -1,0 +1,7 @@
+{
+  "name": "Wardeh Joriyeh - Your Plant Companion",
+  "description": "An interactive gardening assistant named Wardeh Joriyeh who provides fun, witty advice for indoor plants. Identify plants, diagnose problems, and set care reminders.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
